@@ -1,6 +1,6 @@
 ---
 title: "Super Market Showdown"
-excerpt: "Wave based fighting game with silly aspects<br/><img src='/images/500x300.png'>"
+excerpt: "Wave based fighting game with silly aspects<br/><img src='/images/SuperMarketShowdown.png' width='500' height='300'>"
 collection: portfolio
 ---
 
