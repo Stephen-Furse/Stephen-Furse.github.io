@@ -4,7 +4,7 @@ excerpt: "Wave based fighting game with silly aspects<br/><img src='/images/500x
 collection: portfolio
 ---
 
-If you do want to be able to play this game you can find it [here](https://static-eulogy-studios.itch.io).
+If you want to play this game you can find it [here](https://static-eulogy-studios.itch.io).
 
 Mechanics included in the game and made by me; player controller, multiple weapon attack types (melee, shotgun style, throwables, rapid fire), ammo count, weapon pickups (stackable), simple follow enemy AI, wave spawning with scaling difficulty, randomised enemy sounds per weighted system, enemy hurt sounds, All of the UI features.
 
