@@ -4,7 +4,7 @@ excerpt: "Procedural Generated Dungeon Diving Game<br/><img src='/images/Dungeon
 collection: portfolio
 ---
 
-If you do want to be able to play this game you can find it [here](https://https://static-eulogy-studios.itch.io/dungeon-crawlers).
+If you do want to be able to play this game you can find it [here](https://static-eulogy-studios.itch.io/dungeon-divers).
 
 Mechanics included in the game; A* pathfiding with random roam based on distance from player, Graph based procedural generation, swapable weapons, multiple attack types, health/mana systems, difficulty systems, level difficulty scaling, item pickups, randomised drops/weight based loot system.
 

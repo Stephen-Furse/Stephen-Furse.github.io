@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 ---
-Welcome! I am Stephen, currently Studying Games Programming (BSC) at Anglia Ruskin University! This is a showcase of the projects I have done at University but also at College and in my free time! 
+Welcome! I am Stephen, currently Studying Games Programming (BSC) at Anglia Ruskin University! This is a showcase of the projects I have done at University but also at College and in my free time! Some of these are playable games within the browser and some are only downloadable unfortunatley.
 
 {% include base_path %}
 
