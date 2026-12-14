@@ -12,4 +12,7 @@ This was by far one of the biggest projects that I've done to date (12/11/2026) 
 
 The main things that I learnt from this project was a heavy amount of time management. But also how to use Unreal Engine 5 effectively and efficiently using most of its capabilities including landscaping tools, parenting blueprints, weighted randomisation systems, how to make simple ai's, how to make a cutscene, 3D triggerboxes, map design and key parts of what makes a good map, enemy wave spawning with difficulty scaling, a checkpoint system for the story mode only allowing certain parts to be accesible at a given time, asyncronhous loading to make the levels load faster with a loading screen.
 
-[![Putrescene Trailer v1](https://markdown-videos-api.jorgenkh.no/youtube/jiZRXtW30dI)](https://youtu.be/jiZRXtW30dI)
+<video width="320" height="240" controls>
+  <source src="/videos/0608(4).mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
