@@ -1,6 +1,6 @@
 ---
 title: "Putrescene (2024-2025)"
-excerpt: "Zombie Story game and wave shooter <br/><img src='/images/Putrescene.png' width='500' height='300' >"
+excerpt: "Zombie Story game and wave shooter <br/><img src='/images/portfolio2.png' width='500' height='300' >"
 collection: portfolio
 ---
 
