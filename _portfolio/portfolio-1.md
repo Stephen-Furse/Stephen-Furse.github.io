@@ -1,6 +1,6 @@
 ---
 title: "Dungeon Crawlers"
-excerpt: "Procedural Generated Dungeon Diving Game<br/><img src='/images/DungeonCrawlers.png'>"
+excerpt: "Procedural Generated Dungeon Diving Game<br/><img src='/images/DungeonCrawlers.png' width='500' height='300' >"
 collection: portfolio
 ---
 
